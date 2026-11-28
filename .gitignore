@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+runtime/
+# Parent repository ignores these globally; these are synthetic demo artifacts.
+!assets/*.png
+!assets/*.jpg
+!examples/*.png
